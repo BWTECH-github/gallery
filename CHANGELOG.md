@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/).
 
+## [17.0.17] - 2026-12-02
+
+### Fixed
+- Touch: Die Knöpfe der Galerieleiste, der Knopf „Galerie-Ansicht“ in den Dateien und die Krumen haben eine 44 × 44 Pixel große Fläche (vorher 32 × 32). Auf schmalen Telefonen stehen die Krumen in einer eigenen Zeile über den Knöpfen.
+
 ## [17.0.16] - 2026-11-25
 
 ### Security

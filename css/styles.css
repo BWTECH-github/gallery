@@ -516,6 +516,22 @@ body.oco-shell #content.app-gallery #controls .actions .button.new:hover img {
 	opacity: 1;
 }
 
+/* Touch: der Neu-Knopf mit 44er-Fläche wie die übrigen Knöpfe der Leiste
+   (gallerybutton.css), das Symbol bleibt 16. Jede Krume mindestens 44 × 44
+   (das Haus war 41 × 42). Gleiche Grenze wie im Kern. */
+@media (max-width: 600px), (pointer: coarse) {
+	body.oco-shell #content.app-gallery #controls .actions .button.new {
+		width: 44px;
+		height: 44px;
+	}
+
+	#controls #breadcrumbs .crumb a {
+		box-sizing: border-box;
+		min-width: 44px;
+		min-height: 44px;
+	}
+}
+
 /* Albuminfo und Freigabe öffnen unter ihrer Leiste, rechtsbündig mit deren
    Innenrand. */
 body.oco-shell #content.app-gallery #controls .album-info-container,
@@ -550,5 +566,15 @@ body.oco-shell #content.app-gallery #controls #dropdown {
 	body.oco-shell #content.app-gallery #controls #dropdown {
 		right: var(--oco-space-4);
 		max-width: calc(100% - 2 * var(--oco-space-4));
+	}
+}
+
+/* Schmale Telefone: mit 44er-Knöpfen reicht eine Zeile nicht für Krumen und
+   alle Knöpfe (nötig 432 px, bei 390 px Breite sind 358 frei). Statt dass
+   ein Teil der Knöpfe umbricht, bekommen die Krumen die erste Zeile für
+   sich und alle Knöpfe stehen gemeinsam darunter. */
+@media only screen and (max-width: 480px) {
+	body.oco-shell #content.app-gallery #controls #breadcrumbs {
+		flex-basis: 100%;
 	}
 }

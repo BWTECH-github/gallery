@@ -174,3 +174,18 @@ body.oco-shell .oco-list-head #gallery-button #button-loading,
 	left: 50%;
 	margin: -12px 0 0 -12px;
 }
+
+/* ==========================================================================
+ * Touch: die Symbolknöpfe der Galerieleiste und der Knopf „Galerie-Ansicht“
+ * mit 44er-Fläche, die Symbole bleiben 16. Gleiche Grenze wie im Kern
+ * (schmales Fenster oder grober Zeiger). Steht nach den Grundregeln: gleiche
+ * Gewichtung.
+ * ========================================================================== */
+@media (max-width: 600px), (pointer: coarse) {
+	#controls :is(#sort-date-button, #sort-name-button, #share-button, #album-info-button, #filelist-button),
+	body.oco-shell .oco-list-head #gallery-button,
+	#body-public #controls #gallery-button {
+		width: 44px;
+		height: 44px;
+	}
+}
