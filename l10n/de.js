@@ -111,6 +111,12 @@ OC.L10N.register(
     "sharing is disabled" : "Teilen ist deaktiviert",
     "For more information, please ask the person who has sent you this link." : "Um nähere Informationen zu erhalten, wende Dich bitte an die Person, die Dir diesen Link geschickt hat.",
     "Add to your owncloud.online" : "Zu Deiner owncloud.online hinzufügen",
-    "Picture view" : "Bildansicht"
+    "Picture view" : "Bildansicht",
+    "Open in Gallery" : "In Galerie öffnen",
+    "Could not load the description: {message}" : "Die Beschreibung konnte nicht geladen werden: {message}",
+    "Could not load the copyright notice: {message}" : "Der Urheberrechtshinweis konnte nicht geladen werden: {message}",
+    "Proceed" : "Weiter",
+    "Home" : "Startseite",
+    "Remote address" : "Server-Adresse"
 },
 "nplurals=2; plural=(n != 1);");
